@@ -1,5 +1,7 @@
 # Python tests with GitHub Actions
 
+[![Python CI](https://github.com/Yeswant0106/gitflow-demo/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Yeswant0106/gitflow-demo/actions/workflows/ci.yml)
+
 A small arithmetic module for practicing branch-based development and automated tests.
 
 From the repository root, use Python 3.12 in a virtual environment.
